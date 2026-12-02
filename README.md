@@ -49,10 +49,17 @@ This project is maintained by Perforce Engineering and fully supported. Pull req
 
 ## Usage
 ### Installing
-1. Find the "P4Search" listing on <a href="https://www.fab.com" target="_blank" rel="noopener noreferrer">Fab</a> and click **Add to My Library** (or, from within the Unreal Editor, open the **Fab** tab and search for "P4Search").
+#### Via Fab
+1. Find the "P4Search" listing on [Fab](https://www.fab.com/) and click **Add to My Library** (or, from within the Unreal Editor, open the **Fab** tab and search for "P4Search").
 2. From your Fab library, click **Add to Project** and select the target Unreal project (5.5-5.9).
 3. Launch the project's Editor. If the plugin isn't already enabled, go to **Edit > Plugins**, search for "P4Search", and enable it — the Editor will prompt to restart.
-4. Open the **P4Search** tab (Window > P4Search) and log in with your Perforce credentials against a running <a href="https://help.perforce.com/helix-core/integrations-plugins/p4search/current/Content/P4Search/Home-p4search.html" target="_blank" rel="noopener noreferrer">P4 Search</a> server.
+4. Open the **P4Search** tab (Window > P4Search) and log in with your Perforce credentials against a running [P4 Search](https://help.perforce.com/helix-core/integrations-plugins/p4search/current/Content/P4Search/Home-p4search.html) server.
+
+#### Via the GitHub package
+1. Go to this repository's Releases page and download the zip for your platform (e.g. `P4Search_Win64.zip`, `P4Search_Mac.zip`).
+2. Unzip it into your project's `Plugins` folder (create one at the project root if it doesn't exist), or into your Engine's `Plugins` folder to make it available to all projects.
+3. Launch the project's Editor. If the plugin isn't already enabled, go to **Edit > Plugins**, search for "P4Search", and enable it — the Editor will prompt to restart.
+4. Open the **P4Search** tab (Window > P4Search) and log in with your Perforce credentials against a running [P4 Search](https://help.perforce.com/helix-core/integrations-plugins/p4search/current/Content/P4Search/Home-p4search.html) server.
 
 ### Building from source
 Local development builds (macOS):
