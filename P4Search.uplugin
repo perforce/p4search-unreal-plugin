@@ -1,7 +1,7 @@
 {
 	"FileVersion": 3,
-	"Version": 1,
-	"VersionName": "1.0",
+	"Version": 202650,
+	"VersionName": "2026.5.0",
 	"FriendlyName": "P4Search",
 	"Description": "Search, preview, and pull assets from a Helix Core depot indexed by P4Search directly into your Unreal project.",
 	"Category": "Other",
@@ -19,7 +19,8 @@
 		{
 			"Name": "P4Search",
 			"Type": "Editor",
-			"LoadingPhase": "Default"
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [ "Win64", "Mac" ]
 		}
 	],
 	"Plugins": [
